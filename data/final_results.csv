@@ -1,0 +1,19 @@
+Question,Answer
+Q1: Total delivered orders,316981
+Q2: City-wise net GMV ranking,Bengaluru > Mumbai > Gurugram > Hyderabad
+Q3: Night order percentage,16.89%
+Q4: Average GMV (Night),₹475.08
+Q4: Average GMV (Day),₹575.30
+Q5: Night on-time delivery,80.31%
+Q5: Day on-time delivery,66.58%
+Q6: Night contribution margin/order,-₹22.78
+Q6: Day contribution margin/order,₹97.17
+Q7: Worst city by night contribution margin,Hyderabad (-₹53.96/order)
+Q8: Night repeat rate,85.72%
+Q9: Night refund rate,2.72%
+Q9: Day refund rate,1.81%
+Q10: Duplicate rows removed,3702
+Q11: Raw UTC timestamp rows,102224
+Q12: Free-delivery orders/user,0.7467
+Q12: Control orders/user,0.6501
+Q12: Experiment lift,14.85%
